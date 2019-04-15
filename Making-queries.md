@@ -109,5 +109,5 @@ count = mymodel.count(field1__gt=5, field2='test') # return integer
 This method creates some new row in table
 
 ```python
-mymodel.create(x=10, y=15, z=25)
+mymodel.create(x=10, y=15, z=25, date=datetime.now(), json={'some': 'data'})
 ```
