@@ -27,12 +27,18 @@ class MyModel(Model):
 
 ```python
 # Script file: main.py
-import mymodels
-from mymodels import NewsModel, MyModel
+from mymodels import NewsModel
 from jugo import manage
 
 manage.syncdb('mymodels')
 
 model = NewsModel()
 print(model.objects(x=5, j_select=['x', 'y', 'json'])[0].y)
+
+for item in model.objects(x__gt=5):
+    item.y = 120
+    item.json = {'hello': 2}
+    item.save()
+
+model.create(x=23, y=55)
 ```
