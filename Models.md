@@ -16,3 +16,7 @@ class MyModel(Model):
 ```
 
 There is not all types in this example.
+
+Also there are exists fields, which you cant use. It's - `id`, `j_select`, `j_limit`, `j_order` and `__` ( `field__` on example)
+
+`id` field is default field for all models.
