@@ -1,4 +1,4 @@
-There are two types of queries you can do: `.objects()` and `.count()`
+There are three methods: `.objects()`, `.count()`, `.create()`
 
 ### `.objects()`
 
@@ -103,4 +103,11 @@ This method return count of rows. All operators from `.objects()` you can use th
 ```python
 count = mymodel.count(field1__gt=5, field2='test') # return integer
 
+```
+
+### `.create` method
+This method creates some new row in table
+
+```python
+mymodel.create(x=10, y=15, z=25)
 ```
