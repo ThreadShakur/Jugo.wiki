@@ -10,7 +10,7 @@ Installing:
 
 Using example:
 
-```
+```python
 # Model file: mymodels.py
 from jugo.models.Model import Model
 import jugo.models.types as types
@@ -25,7 +25,7 @@ class MyModel(Model):
     json = types.JSON()
 ```
 
-```
+```python
 # Script file: main.py
 import mymodels
 from mymodels import NewsModel, MyModel
