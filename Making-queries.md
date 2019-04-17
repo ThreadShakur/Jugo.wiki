@@ -108,6 +108,9 @@ count = mymodel.count(field1__gt=5, field2='test') # return integer
 ### `.create` method
 This method creates some new row in table
 
+After creating you will get DataObject, like in .objects() method
+
 ```python
-mymodel.create(x=10, y=15, z=25, date=datetime.now(), json={'some': 'data'})
+obj = mymodel.create(x=10, y=15, z=25, date=datetime.now(), json={'some': 'data'})
+print(obj.x + obj.y)
 ```
